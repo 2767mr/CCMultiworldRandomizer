@@ -3,15 +3,22 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "start": "esbuild --target=es2018 --format=esm --bundle --outfile=plugin.js plugin.ts"
+    "start": "node ./build.mjs",
+    "watch": "nodemon -i mw-rando/ -e ts,js,mjs,cjs,json"
   },
   "author": "",
   "license": "MIT",
   "devDependencies": {
+    "@types/node": "^20.4.9",
     "esbuild": "^0.18.15",
-    "typescript": "^5.1.6"
+    "nax-ccuilib": "conorlawton/nax-ccuilib",
+    "nax-module-cache": "github:conorlawton/nax-module-cache",
+    "nodemon": "^3.0.1",
+    "typescript": "^5.1.6",
+    "ultimate-crosscode-typedefs": "github:krypciak/ultimate-crosscode-typedefs"
   },
   "dependencies": {
-    "archipelago.js": "^1.1.0"
+    "archipelago.js": "file:../../../../Downloads/archipelago.js-1.1.0-isomorphicless.tgz",
+    "esbuild-plugin-polyfill-node": "^0.3.0"
   }
 }
